@@ -1,0 +1,10 @@
+services:
+  agent-service:
+    build: .
+    ports:
+      - "8000:8000"  # HOST_PORT : CONTAINER_PORT
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - DATABASE_URL=postgresql://postgres:castertroy@host.docker.internal:5432/ai_lab
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

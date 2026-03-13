@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langgraph
+langgraph-checkpoint-postgres
+langchain-ollama
+psutil
+sse-starlette
+psycopg[binary]
+langchain-core
